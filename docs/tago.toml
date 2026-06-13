@@ -1,0 +1,10 @@
+title       = "dmoj"
+baseURL     = "https://dmoj-cli.tamnd.com/"
+description = "Browse DMOJ competitive programming problems"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/dmoj-cli"
